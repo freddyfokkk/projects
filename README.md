@@ -65,7 +65,13 @@ Welcome to my data science portfolio. This repository contains end-to-end data a
 - A **Value Realization Dashboard** was established to track simulated ROI, fulfillment efficiency, and risk mitigation. Key metrics included a Fulfillment Efficiency (Precision for On-time) of 2.37%, Risk Mitigation (Recall for Late Deliveries) of 98.35%, and a Simulated ROI Value of $67,300.00 from risk mitigation efforts.
 - **Cloud & Architecture Alignment** provided a conceptual cloud-based framework for scalable and automated continuous data ingestion, model execution, and reporting, leveraging services for data lakes, data warehouses, ML platforms, and BI tools.
 - Finally, **Delivery & Governance Artifacts** were outlined, including templates for a Project Kickoff Document, Workflow Timeline, and Executive Presentation, to ensure agile execution and cross-functional alignment. The project demonstrates a comprehensive approach from data to deployment strategy, with clear documentation for stakeholders.
-  
+
+## 8. NTUC Enterprise Data Strategy & AI Readiness
+* **Core Objective:** Designed a practical roadmap to unify siloed member and training records across unions and e2i into a single, PDPA-safe member view that supports smarter outreach and reskilling decisions.
+* **Tech Stack:** Python, Pandas, Scikit-Learn, SHAP, Matplotlib
+* **Key Deliverable:** [Jupyter Notebook](08_NTUC_Enterprise_Data_Strategy_&_AI_Readiness.ipynb) | [One-Page Executive Summary](08_NTUC_Enterprise_Data_Strategy_Summary.pdf.pdf)
+* **Summary:** Addresses fragmented member records—where duplicate profiles, mixed date formats, inconsistent sector labels, and missing occupation fields can slow down support or skew reporting. Demonstrates how deduplicating records into a unified member profile, enforcing tiered access and privacy guardrails (including keeping grievance data separate from marketing), and ranking reskilling/retention priorities can improve outreach value while keeping human decision-making in charge. *(Illustrative proof of concept on synthetic data—10,000 raw records mapped to 8,998 unique members; ROI figures reflect a simulation on a fixed $90K budget rather than a live forecast.)*
+
 ## 🛠️ Main Repository Structure
 
 *   `Stock_Trade_Data_Analysis.ipynb`- Data exploration, time series analysis, and predictive modeling for stock trades.
