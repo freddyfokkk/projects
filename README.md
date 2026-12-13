@@ -88,6 +88,8 @@ Welcome to my data science portfolio. This repository contains end-to-end data a
 * `06 Maritime_AI_Fuel_Emissions_Optimization.pdf` - Executive summary outlining AI-driven strategies for sustainable maritime logistics.
 * `07 AI_Delivery_&_Value_Realization_Portfolio_Project.ipynb` - Analytical frameworks and code for tracking AI model performance and business value realization.
 * `07 AI_Delivery_Value_Realization.pdf` - Executive presentation outlining the business impact, ROI, and strategic delivery of AI solutions.
+* `08_NTUC_Enterprise_Data_Strategy_&_AI_Readiness.ipynb` - Enterprise data strategy, data quality remediation, PDPA governance framework, and AI/ROI simulation for member retention and reskilling.
+* `08_NTUC_Enterprise_Data_Strategy_Summary.pdf` - One-page executive summary outlining current data challenges, golden member record foundation, governance tiers, and targeted outreach impact.
 
 ---
 
